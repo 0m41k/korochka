@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="36 рецептов для аэрогриля Polaris PAF 5502 с ингредиентами, температурой и временем приготовления.">
+  <meta name="theme-color" content="#fffdfa">
+  <title>Корочка — рецепты для Polaris PAF 5502</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="recipes.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#catalog">Перейти к рецептам</a>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-oven" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M4 9h16M8 6.4h.1m3.3 0h.1M8 14.5h8m-6.5 2.8h5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.4 15.4 4.1 4.1"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v4.8l3 1.8"/></symbol>
+    <symbol id="i-temp" viewBox="0 0 24 24"><path d="M10 14.4V5a2 2 0 0 1 4 0v9.4a4 4 0 1 1-4 0Z"/><path d="M12 12v5.5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.4c-2.7-2.3-6.7-2.3-9-1.6v13.8c2.3-.7 6.3-.7 9 1.6 2.7-2.3 6.7-2.3 9-1.6V4.8c-2.3-.7-6.3-.7-9 1.6Zm0 0v13.8"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-dish" viewBox="0 0 24 24"><path d="M4 16h16M6 16v-1a6 6 0 0 1 12 0v1M12 7V5m-6.5 14h13"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.2 5.6a5 5 0 0 0-7.1 0L12 6.7l-1.1-1.1a5 5 0 0 0-7.1 7.1l1.1 1.1L12 21l7.1-7.2 1.1-1.1a5 5 0 0 0 0-7.1Z"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="#" aria-label="Корочка, главная">
+        <span class="brand-mark"><svg class="icon"><use href="#i-oven"/></svg></span>
+        <span>Корочка</span>
+      </a>
+      <nav class="header-links" aria-label="Навигация">
+        <a class="manual-link" aria-label="Инструкция Polaris" href="https://e52e3ee2-628b-49a9-9e26-e5a61fd72b20.selcdn.net/upload/iblock/c37/6ou9nifn8ayao3m3a63vz7td7k0ssekn.pdf#page=11" target="_blank" rel="noopener">
+          <svg class="icon"><use href="#i-book"/></svg>
+          <span>Инструкция Polaris</span>
+        </a>
+        <a class="favorites-link" href="#favorites">
+          <svg class="icon"><use href="#i-heart"/></svg>
+          <span>Избранное</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell" id="main">
+    <p id="storage-message" class="storage-message" role="status" hidden></p>
+    <div id="home">
+      <section class="hero" aria-labelledby="home-title">
+        <div class="hero-copy">
+          <h1 id="home-title">Рецепты для<br class="hero-break"> <span>аэрогриля</span></h1>
+          <p>Пошаговые рецепты для <strong>Polaris PAF 5502.</strong> От хрустящих крылышек до яблочного пирога.</p>
+          <a class="primary-button" href="#catalog">Смотреть рецепты</a>
+        </div>
+        <div class="hero-media">
+          <img src="assets/hero.webp" alt="Румяные куриные крылышки с картофельными дольками и лимоном" width="1200" height="800" fetchpriority="high">
+        </div>
+      </section>
+
+      <section id="catalog" class="catalog" aria-labelledby="catalog-title" tabindex="-1">
+        <div class="catalog-heading">
+          <h2 id="catalog-title">Все рецепты</h2>
+          <div class="search-field" role="search">
+            <svg class="icon"><use href="#i-search"/></svg>
+            <label class="sr-only" for="recipe-search">Поиск по названию или ингредиенту</label>
+            <input id="recipe-search" type="search" placeholder="Название или ингредиент" autocomplete="off">
+            <button type="button" class="clear-search" aria-label="Очистить поиск" hidden><svg class="icon"><use href="#i-close"/></svg></button>
+          </div>
+        </div>
+        <div class="catalog-toolbar">
+          <div class="filters" role="group" aria-label="Категории рецептов">
+            <button class="filter" type="button" data-category="all" aria-pressed="true">Все</button>
+            <button class="filter" type="button" data-category="chicken" aria-pressed="false">Курица</button>
+            <button class="filter" type="button" data-category="fish" aria-pressed="false">Рыба</button>
+            <button class="filter" type="button" data-category="potato" aria-pressed="false">Картофель</button>
+            <button class="filter" type="button" data-category="vegetables" aria-pressed="false">Овощи</button>
+            <button class="filter" type="button" data-category="baking" aria-pressed="false">Выпечка</button>
+          </div>
+          <p id="result-count" class="result-count" role="status"></p>
+        </div>
+        <div id="recipe-grid" class="recipe-grid"></div>
+        <div id="empty-state" class="empty-state" hidden>
+          <svg class="icon"><use href="#i-search"/></svg>
+          <h3>Рецепты не найдены</h3>
+          <p>Попробуйте другой ингредиент или сбросьте фильтры.</p>
+          <button type="button" class="secondary-button" id="reset-filters">Сбросить фильтры</button>
+        </div>
+        <div id="empty-favorites" class="empty-state" hidden>
+          <svg class="icon"><use href="#i-heart"/></svg>
+          <h3>Здесь будут любимые рецепты</h3>
+          <p>Нажми на сердечко рядом с блюдом, чтобы сохранить его.</p>
+          <a class="secondary-button" href="#catalog">Все рецепты</a>
+        </div>
+        <noscript><p>Включите JavaScript в браузере, чтобы открыть каталог.</p></noscript>
+      </section>
+    </div>
+    <section id="recipe-detail" class="detail" aria-labelledby="recipe-title" hidden></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div>
+        <a class="wordmark" href="#" aria-label="Корочка, главная">
+          <span class="brand-mark"><svg class="icon"><use href="#i-oven"/></svg></span>
+          <span>Корочка</span>
+        </a>
+        <p>Рецепты для Polaris PAF 5502</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://e52e3ee2-628b-49a9-9e26-e5a61fd72b20.selcdn.net/upload/iblock/c37/6ou9nifn8ayao3m3a63vz7td7k0ssekn.pdf#page=11" target="_blank" rel="noopener">Таблица программ Polaris</a>
+        <a href="https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures" target="_blank" rel="noopener">Температура готовности продуктов</a>
+      </div>
+    </div>
+  </footer>
+
+  <template id="card-template">
+    <article class="recipe-card">
+      <a class="card-link">
+        <img class="card-image" alt="" width="580" height="370" decoding="async">
+        <div class="card-copy">
+          <p class="card-category"></p>
+          <h3 class="card-title"></h3>
+          <p class="card-description"></p>
+          <div class="card-meta">
+            <span><svg class="icon"><use href="#i-clock"/></svg><span class="card-time"></span></span>
+            <span><svg class="icon"><use href="#i-temp"/></svg><span class="card-temperature"></span></span>
+          </div>
+        </div>
+      </a>
+      <button type="button" class="favorite-toggle card-favorite" aria-pressed="false">
+        <svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>
+      </button>
+    </article>
+  </template>
+</body>
+</html>
